@@ -1,0 +1,501 @@
+order_id,order_date,restaurant,cuisine,city,items_ordered,order_value,discount_pct,final_value,delivery_time_mins,rating,payment_method
+24,2024-01-01,Pasta Palace,Italian,Bangalore,2,652.45,0,652.45,66,3.3,Card
+317,2024-01-04,The Waffle Co,Desserts,Bangalore,5,231.55,10,208.4,44,4.7,Cash
+418,2024-01-04,Burger Barn,Fast Food,Bangalore,2,278.28,50,139.14,65,4.7,Wallet
+302,2024-01-05,Pasta Palace,Italian,Chennai,5,160.26,20,128.21,29,4.1,UPI
+336,2024-01-05,Shawarma Street,Middle Eastern,Bangalore,3,898.09,10,808.28,75,4.0,UPI
+366,2024-01-05,Pasta Palace,Italian,Chennai,2,581.59,0,581.59,67,2.9,UPI
+172,2024-01-06,The Waffle Co,Desserts,Bangalore,5,439.57,0,439.57,32,3.1,Wallet
+376,2024-01-06,Punjabi Dhaba,North Indian,Pune,3,542.33,30,379.63,57,4.8,Wallet
+436,2024-01-07,Biryani Blues,North Indian,Mumbai,4,962.09,0,962.09,35,2.1,Cash
+496,2024-01-07,Thali Express,Gujarati,Chennai,3,1051.58,0,1051.58,21,2.8,Cash
+124,2024-01-08,Chole Bhature King,North Indian,Mumbai,3,680.26,0,680.26,20,3.0,Wallet
+155,2024-01-08,Noodle House,Chinese,Hyderabad,2,776.44,0,776.44,32,3.7,Wallet
+138,2024-01-09,Dragon Palace,Chinese,Mumbai,1,163.46,50,81.73,20,2.1,Card
+149,2024-01-09,Burger Barn,Fast Food,Hyderabad,2,831.61,0,831.61,71,4.7,UPI
+249,2024-01-09,Shawarma Street,Middle Eastern,Chennai,4,1007.07,50,503.54,16,2.9,Card
+233,2024-01-10,Pasta Palace,Italian,Surat,5,967.74,0,967.74,28,4.1,UPI
+282,2024-01-10,Burger Barn,Fast Food,Delhi,5,635.15,0,635.15,38,2.5,Wallet
+337,2024-01-10,The Waffle Co,Desserts,Hyderabad,3,893.77,50,446.88,30,4.3,Card
+242,2024-01-12,Thali Express,Gujarati,Hyderabad,4,463.19,50,231.59,61,4.1,Cash
+174,2024-01-15,Pizza Hub,Italian,Surat,5,654.3,30,458.01,48,4.7,Card
+206,2024-01-15,Pasta Palace,Italian,Hyderabad,5,688.64,0,688.64,68,3.8,UPI
+86,2024-01-17,Shawarma Street,Middle Eastern,Bangalore,4,302.5,30,211.75,25,2.1,UPI
+131,2024-01-17,Burger Barn,Fast Food,Bangalore,4,242.36,0,242.36,23,2.9,Card
+55,2024-01-20,Sushi Stop,Japanese,Mumbai,3,292.38,0,292.38,18,4.0,Card
+185,2024-01-20,Pasta Palace,Italian,Bangalore,4,121.05,0,121.05,59,4.8,Cash
+44,2024-01-21,Punjabi Dhaba,North Indian,Delhi,5,845.58,0,845.58,69,3.0,UPI
+446,2024-01-21,Burger Barn,Fast Food,Hyderabad,1,787.6,10,708.84,26,2.9,UPI
+414,2024-01-22,Noodle House,Chinese,Bangalore,4,663.33,10,597.0,48,4.4,Card
+342,2024-01-23,Thali Express,Gujarati,Pune,1,128.78,0,128.78,46,4.1,Wallet
+424,2024-01-23,Dragon Palace,Chinese,Chennai,5,1084.65,20,867.72,53,4.9,Cash
+361,2024-01-24,Sushi Stop,Japanese,Pune,2,576.14,0,576.14,55,2.7,Wallet
+297,2024-01-25,Tandoor Nights,North Indian,Mumbai,1,1007.08,10,906.37,43,4.5,Wallet
+6,2024-01-27,Punjabi Dhaba,North Indian,Delhi,2,1146.72,50,573.36,60,2.5,Wallet
+39,2024-01-28,The Waffle Co,Desserts,Bangalore,4,290.55,0,290.55,26,4.2,Wallet
+405,2024-01-28,Punjabi Dhaba,North Indian,Pune,3,660.34,0,660.34,61,3.1,Card
+478,2024-01-28,Dosa Corner,South Indian,Delhi,4,161.45,0,161.45,39,4.9,Card
+11,2024-01-29,Dosa Corner,South Indian,Chennai,5,952.42,10,857.18,24,3.8,UPI
+111,2024-01-29,Pizza Hub,Italian,Chennai,4,505.33,10,454.8,61,4.9,Card
+440,2024-01-29,Dragon Palace,Chinese,Delhi,2,139.87,50,69.94,20,3.4,UPI
+455,2024-01-29,Dosa Corner,South Indian,Delhi,4,1131.03,10,1017.93,53,2.7,UPI
+179,2024-01-30,Noodle House,Chinese,Pune,2,519.53,30,363.67,67,2.7,Cash
+207,2024-01-30,Punjabi Dhaba,North Indian,Hyderabad,5,339.38,0,339.38,34,2.7,Card
+222,2024-02-01,Punjabi Dhaba,North Indian,Chennai,2,481.39,0,481.39,53,4.1,Wallet
+245,2024-02-01,Punjabi Dhaba,North Indian,Mumbai,2,659.67,0,659.67,30,2.0,Wallet
+442,2024-02-05,Punjabi Dhaba,North Indian,Delhi,3,429.95,0,429.95,72,3.7,Wallet
+60,2024-02-06,Shawarma Street,Middle Eastern,Mumbai,4,207.64,50,103.82,42,2.2,Card
+364,2024-02-06,Idli Wala,South Indian,Pune,2,684.48,30,479.14,33,4.9,Cash
+448,2024-02-06,Pizza Hub,Italian,Pune,4,818.05,0,818.05,34,3.4,Wallet
+31,2024-02-08,Pasta Palace,Italian,Delhi,4,665.96,10,599.36,22,3.0,UPI
+144,2024-02-09,Idli Wala,South Indian,Surat,3,169.98,20,135.98,30,2.6,UPI
+186,2024-02-09,Dragon Palace,Chinese,Chennai,1,400.81,50,200.41,49,2.3,Wallet
+441,2024-02-09,Biryani Blues,North Indian,Pune,1,297.89,30,208.52,67,4.2,Card
+444,2024-02-11,Punjabi Dhaba,North Indian,Pune,3,669.44,50,334.72,40,3.6,Wallet
+4,2024-02-12,Thali Express,Gujarati,Pune,1,605.32,20,484.26,40,2.1,UPI
+261,2024-02-12,Punjabi Dhaba,North Indian,Surat,1,829.91,20,663.93,20,3.3,UPI
+194,2024-02-16,The Waffle Co,Desserts,Delhi,5,137.78,20,110.22,35,4.4,Card
+332,2024-02-17,Idli Wala,South Indian,Chennai,3,643.08,0,643.08,69,4.2,Wallet
+236,2024-02-18,Thali Express,Gujarati,Delhi,4,467.95,20,374.36,56,3.3,Wallet
+12,2024-02-19,Pizza Hub,Italian,Delhi,3,275.03,0,275.03,26,3.2,Card
+238,2024-02-19,Idli Wala,South Indian,Delhi,3,1120.98,50,560.49,63,2.1,Cash
+313,2024-02-19,Biryani Blues,North Indian,Surat,3,428.66,0,428.66,67,2.8,Cash
+382,2024-02-19,Dosa Corner,South Indian,Chennai,4,564.45,50,282.23,37,2.2,Cash
+429,2024-02-21,The Waffle Co,Desserts,Surat,5,263.06,10,236.75,44,3.4,Cash
+453,2024-02-21,Sushi Stop,Japanese,Bangalore,2,253.5,0,253.5,16,4.9,UPI
+290,2024-02-22,Dragon Palace,Chinese,Hyderabad,4,850.61,0,850.61,49,4.8,UPI
+458,2024-02-22,Idli Wala,South Indian,Pune,5,1045.08,0,1045.08,57,4.7,Cash
+263,2024-02-23,Tandoor Nights,North Indian,Surat,4,1180.25,50,590.12,67,4.0,Card
+198,2024-02-24,Punjabi Dhaba,North Indian,Mumbai,1,903.23,20,722.58,19,3.8,UPI
+463,2024-02-26,Burger Barn,Fast Food,Surat,3,208.95,20,167.16,54,3.9,Cash
+118,2024-02-27,Dosa Corner,South Indian,Pune,2,229.9,0,229.9,29,4.3,UPI
+267,2024-02-27,Biryani Blues,North Indian,Pune,3,181.36,30,126.95,67,4.6,Card
+289,2024-02-27,Sushi Stop,Japanese,Surat,1,1104.46,0,1104.46,55,4.0,Wallet
+314,2024-02-28,Shawarma Street,Middle Eastern,Hyderabad,3,1186.68,0,1186.68,42,2.5,Cash
+62,2024-02-29,Burger Barn,Fast Food,Pune,2,152.15,0,152.15,17,2.7,UPI
+390,2024-02-29,Pizza Hub,Italian,Surat,2,100.11,20,80.09,59,2.9,Cash
+349,2024-03-01,Tandoor Nights,North Indian,Delhi,2,951.58,50,475.79,52,3.2,Wallet
+193,2024-03-03,Biryani Blues,North Indian,Pune,1,459.98,0,459.98,31,4.7,Card
+205,2024-03-03,Sushi Stop,Japanese,Delhi,4,188.07,0,188.07,44,3.8,UPI
+218,2024-03-04,Pasta Palace,Italian,Chennai,2,572.45,0,572.45,22,3.3,Cash
+370,2024-03-04,Burger Barn,Fast Food,Delhi,1,776.97,20,621.58,56,4.8,Card
+273,2024-03-05,Chole Bhature King,North Indian,Delhi,4,700.37,50,350.19,58,3.5,Card
+334,2024-03-05,The Waffle Co,Desserts,Chennai,5,1121.21,0,1121.21,51,3.1,UPI
+352,2024-03-05,Dosa Corner,South Indian,Pune,5,205.32,50,102.66,53,2.6,Card
+73,2024-03-06,The Waffle Co,Desserts,Bangalore,5,622.47,50,311.24,69,5.0,Card
+229,2024-03-06,Pasta Palace,Italian,Delhi,4,419.27,20,335.42,35,2.1,Cash
+292,2024-03-06,Burger Barn,Fast Food,Chennai,3,885.6,20,708.48,35,2.2,Card
+328,2024-03-06,Dragon Palace,Chinese,Delhi,3,681.3,10,613.17,26,5.0,Wallet
+146,2024-03-07,Pasta Palace,Italian,Surat,4,681.75,10,613.58,74,4.9,Cash
+43,2024-03-08,Biryani Blues,North Indian,Bangalore,5,411.22,50,205.61,22,3.5,UPI
+48,2024-03-08,The Waffle Co,Desserts,Delhi,3,148.62,20,118.9,71,2.8,Wallet
+70,2024-03-10,Tandoor Nights,North Indian,Surat,3,1198.11,0,1198.11,60,3.2,Cash
+100,2024-03-10,Burger Barn,Fast Food,Pune,3,861.23,0,861.23,24,4.1,Card
+365,2024-03-10,Pasta Palace,Italian,Bangalore,5,385.24,50,192.62,21,3.1,Card
+275,2024-03-11,Dragon Palace,Chinese,Delhi,5,505.15,30,353.6,44,3.9,Cash
+452,2024-03-14,Burger Barn,Fast Food,Hyderabad,3,491.31,0,491.31,66,2.9,Wallet
+255,2024-03-15,Tandoor Nights,North Indian,Bangalore,5,372.01,20,297.61,22,3.3,Card
+304,2024-03-15,Tandoor Nights,North Indian,Mumbai,3,164.16,30,114.91,53,3.7,Card
+388,2024-03-16,Biryani Blues,North Indian,Surat,3,909.07,10,818.16,21,2.3,Card
+49,2024-03-17,Biryani Blues,North Indian,Chennai,1,643.34,10,579.01,74,5.0,UPI
+210,2024-03-17,Burger Barn,Fast Food,Delhi,1,491.04,0,491.04,31,2.3,Card
+397,2024-03-17,Pasta Palace,Italian,Delhi,1,375.34,20,300.27,60,3.2,Wallet
+84,2024-03-19,Dosa Corner,South Indian,Hyderabad,1,156.5,20,125.2,35,4.9,Card
+351,2024-03-20,Thali Express,Gujarati,Mumbai,5,1187.61,50,593.8,68,4.7,Wallet
+176,2024-03-21,Tandoor Nights,North Indian,Bangalore,4,447.98,20,358.38,27,4.0,Wallet
+344,2024-03-21,Punjabi Dhaba,North Indian,Delhi,3,512.13,50,256.06,49,2.9,Card
+469,2024-03-21,Dragon Palace,Chinese,Chennai,2,1131.26,0,1131.26,58,3.1,Wallet
+498,2024-03-21,Thali Express,Gujarati,Delhi,2,162.21,30,113.55,27,5.0,UPI
+143,2024-03-24,Chole Bhature King,North Indian,Surat,1,967.13,0,967.13,26,2.6,Wallet
+50,2024-03-25,Idli Wala,South Indian,Delhi,3,566.83,0,566.83,45,4.8,Card
+431,2024-03-25,Biryani Blues,North Indian,Pune,1,1019.66,10,917.69,52,3.9,Card
+456,2024-03-25,Dragon Palace,Chinese,Chennai,1,260.72,0,260.72,23,4.0,Cash
+38,2024-03-26,Punjabi Dhaba,North Indian,Surat,2,768.78,0,768.78,63,4.9,Card
+402,2024-03-26,Biryani Blues,North Indian,Chennai,3,233.1,0,233.1,62,5.0,Cash
+413,2024-03-26,Thali Express,Gujarati,Mumbai,5,1132.08,0,1132.08,45,4.7,UPI
+224,2024-03-27,Thali Express,Gujarati,Mumbai,4,518.73,0,518.73,62,3.0,UPI
+225,2024-03-27,Burger Barn,Fast Food,Delhi,5,858.9,50,429.45,65,2.2,UPI
+421,2024-03-27,Noodle House,Chinese,Bangalore,2,464.52,30,325.16,70,2.4,UPI
+148,2024-03-28,Idli Wala,South Indian,Delhi,5,220.4,30,154.28,52,3.3,Card
+166,2024-03-28,Chole Bhature King,North Indian,Delhi,2,238.75,0,238.75,44,3.4,Wallet
+422,2024-03-28,Idli Wala,South Indian,Pune,5,1159.86,30,811.9,41,4.4,Card
+52,2024-03-29,Dosa Corner,South Indian,Hyderabad,2,273.06,30,191.14,58,2.8,UPI
+79,2024-03-29,Tandoor Nights,North Indian,Pune,2,179.68,50,89.84,22,3.0,Cash
+371,2024-03-29,Tandoor Nights,North Indian,Delhi,5,1103.12,0,1103.12,45,3.3,Cash
+137,2024-03-30,Biryani Blues,North Indian,Delhi,3,1045.19,0,1045.19,42,2.0,Cash
+204,2024-03-30,Burger Barn,Fast Food,Mumbai,3,136.1,0,136.1,42,4.0,Wallet
+102,2024-03-31,Pasta Palace,Italian,Bangalore,4,1021.73,30,715.21,39,4.1,Card
+467,2024-03-31,Burger Barn,Fast Food,Bangalore,1,178.8,0,178.8,41,3.4,Wallet
+500,2024-03-31,Biryani Blues,North Indian,Mumbai,2,960.55,0,960.55,56,3.3,UPI
+130,2024-04-01,Dosa Corner,South Indian,Chennai,5,958.19,0,958.19,57,2.1,Cash
+283,2024-04-03,Pasta Palace,Italian,Delhi,1,512.95,30,359.06,67,2.3,UPI
+325,2024-04-03,Tandoor Nights,North Indian,Surat,1,1046.91,30,732.84,31,4.0,Wallet
+30,2024-04-04,Tandoor Nights,North Indian,Hyderabad,5,1080.08,30,756.06,71,4.7,Cash
+358,2024-04-05,Thali Express,Gujarati,Bangalore,2,959.66,10,863.69,41,4.1,Wallet
+399,2024-04-05,Chole Bhature King,North Indian,Chennai,2,761.09,20,608.87,24,3.5,Card
+264,2024-04-06,Dosa Corner,South Indian,Pune,1,411.15,30,287.8,29,5.0,Wallet
+400,2024-04-06,Chole Bhature King,North Indian,Bangalore,5,163.27,50,81.64,40,4.8,UPI
+68,2024-04-08,Sushi Stop,Japanese,Chennai,5,728.18,0,728.18,16,2.4,Cash
+116,2024-04-08,Pizza Hub,Italian,Bangalore,4,92.99,0,92.99,42,4.7,UPI
+197,2024-04-08,Pasta Palace,Italian,Delhi,4,357.66,30,250.36,68,3.7,Cash
+411,2024-04-08,Tandoor Nights,North Indian,Hyderabad,1,655.74,20,524.59,37,4.9,Wallet
+473,2024-04-08,Biryani Blues,North Indian,Hyderabad,4,653.4,10,588.06,34,4.6,Card
+497,2024-04-08,Pizza Hub,Italian,Bangalore,5,636.95,50,318.48,38,2.6,Card
+78,2024-04-09,Tandoor Nights,North Indian,Mumbai,2,414.57,0,414.57,22,2.4,Card
+117,2024-04-10,Dosa Corner,South Indian,Surat,1,1124.85,20,899.88,50,3.3,UPI
+140,2024-04-10,Pasta Palace,Italian,Hyderabad,3,1114.15,0,1114.15,37,2.5,Card
+369,2024-04-11,Tandoor Nights,North Indian,Chennai,3,894.62,50,447.31,27,2.3,Card
+487,2024-04-11,Dosa Corner,South Indian,Bangalore,2,394.83,0,394.83,69,4.0,Card
+26,2024-04-12,Thali Express,Gujarati,Mumbai,1,983.14,0,983.14,19,3.7,Wallet
+228,2024-04-12,Shawarma Street,Middle Eastern,Pune,2,1110.93,20,888.74,46,4.2,UPI
+310,2024-04-12,Pizza Hub,Italian,Pune,3,835.99,50,418.0,70,4.2,Card
+96,2024-04-13,Shawarma Street,Middle Eastern,Pune,4,636.21,30,445.35,60,2.0,UPI
+339,2024-04-13,The Waffle Co,Desserts,Delhi,3,699.9,20,559.92,25,3.4,Cash
+340,2024-04-13,Shawarma Street,Middle Eastern,Pune,5,768.12,10,691.31,75,3.7,Wallet
+485,2024-04-13,Punjabi Dhaba,North Indian,Delhi,1,559.99,20,447.99,37,4.7,Cash
+69,2024-04-14,Shawarma Street,Middle Eastern,Chennai,1,94.25,0,94.25,42,4.5,Cash
+355,2024-04-14,Idli Wala,South Indian,Delhi,3,555.13,20,444.1,20,4.6,UPI
+477,2024-04-14,Noodle House,Chinese,Pune,4,967.42,0,967.42,20,3.5,UPI
+162,2024-04-15,Idli Wala,South Indian,Mumbai,1,507.33,20,405.86,49,3.3,Cash
+241,2024-04-15,Idli Wala,South Indian,Bangalore,3,589.39,0,589.39,20,4.6,Card
+82,2024-04-16,Noodle House,Chinese,Surat,5,757.44,0,757.44,60,3.4,Card
+468,2024-04-16,Biryani Blues,North Indian,Delhi,2,90.57,0,90.57,69,3.8,Wallet
+163,2024-04-17,Idli Wala,South Indian,Hyderabad,3,986.84,50,493.42,20,4.7,Card
+494,2024-04-17,Tandoor Nights,North Indian,Delhi,2,367.11,20,293.69,66,2.2,Wallet
+256,2024-04-18,Sushi Stop,Japanese,Pune,1,1057.86,30,740.5,59,4.2,UPI
+120,2024-04-19,Pasta Palace,Italian,Surat,1,285.97,50,142.99,31,3.4,Card
+122,2024-04-19,Noodle House,Chinese,Surat,4,1103.81,50,551.9,33,4.3,Card
+189,2024-04-19,The Waffle Co,Desserts,Surat,5,934.89,30,654.42,59,2.6,Card
+154,2024-04-20,The Waffle Co,Desserts,Pune,3,921.63,0,921.63,48,3.4,Card
+178,2024-04-20,Dosa Corner,South Indian,Chennai,4,449.85,10,404.87,45,3.5,Cash
+17,2024-04-21,Noodle House,Chinese,Surat,2,509.58,0,509.58,43,4.3,Wallet
+81,2024-04-21,Punjabi Dhaba,North Indian,Delhi,1,867.43,30,607.2,59,4.7,Cash
+136,2024-04-21,Tandoor Nights,North Indian,Bangalore,4,959.09,30,671.36,28,2.3,UPI
+384,2024-04-21,Sushi Stop,Japanese,Mumbai,1,216.59,10,194.93,55,2.7,Wallet
+482,2024-04-21,Tandoor Nights,North Indian,Bangalore,2,386.01,0,386.01,71,2.9,Cash
+269,2024-04-23,Biryani Blues,North Indian,Chennai,2,743.71,20,594.97,58,3.0,UPI
+425,2024-04-24,Chole Bhature King,North Indian,Bangalore,1,655.91,0,655.91,38,3.0,Wallet
+232,2024-04-26,Thali Express,Gujarati,Surat,2,752.86,20,602.29,53,3.8,Wallet
+419,2024-04-26,The Waffle Co,Desserts,Pune,5,748.52,50,374.26,15,3.4,UPI
+493,2024-04-26,Idli Wala,South Indian,Chennai,3,725.54,20,580.43,23,2.6,UPI
+35,2024-04-27,Noodle House,Chinese,Delhi,1,622.82,0,622.82,32,2.8,UPI
+184,2024-04-27,Noodle House,Chinese,Chennai,1,466.38,0,466.38,60,2.5,UPI
+240,2024-04-27,Thali Express,Gujarati,Chennai,5,994.66,50,497.33,75,4.8,Wallet
+58,2024-04-28,Dosa Corner,South Indian,Pune,1,1015.0,0,1015.0,39,2.1,Wallet
+104,2024-04-28,Dosa Corner,South Indian,Chennai,1,258.55,0,258.55,70,2.7,Card
+53,2024-04-30,Dragon Palace,Chinese,Pune,2,849.55,20,679.64,41,3.2,UPI
+363,2024-04-30,Biryani Blues,North Indian,Bangalore,5,519.56,30,363.69,24,2.9,UPI
+237,2024-05-01,Thali Express,Gujarati,Delhi,2,965.95,30,676.16,59,2.9,Card
+279,2024-05-01,Biryani Blues,North Indian,Chennai,2,883.41,20,706.73,41,2.7,Card
+360,2024-05-01,Burger Barn,Fast Food,Pune,1,596.85,0,596.85,69,3.3,Card
+254,2024-05-02,Sushi Stop,Japanese,Mumbai,3,161.38,50,80.69,31,2.2,Card
+391,2024-05-02,Pizza Hub,Italian,Bangalore,1,613.34,0,613.34,44,3.9,UPI
+459,2024-05-02,Burger Barn,Fast Food,Bangalore,2,829.63,30,580.74,75,2.7,Card
+54,2024-05-03,Burger Barn,Fast Food,Bangalore,5,454.29,30,318.0,27,2.3,UPI
+451,2024-05-03,Pizza Hub,Italian,Mumbai,3,376.03,0,376.03,69,2.1,Cash
+160,2024-05-04,Thali Express,Gujarati,Bangalore,5,313.79,50,156.9,29,3.7,UPI
+491,2024-05-04,Pizza Hub,Italian,Chennai,3,966.89,0,966.89,31,2.6,Card
+59,2024-05-05,Pasta Palace,Italian,Delhi,1,104.12,0,104.12,26,2.6,Card
+159,2024-05-05,Punjabi Dhaba,North Indian,Bangalore,1,852.53,0,852.53,16,3.9,Cash
+132,2024-05-06,Punjabi Dhaba,North Indian,Delhi,1,358.19,50,179.09,42,4.8,UPI
+235,2024-05-08,Sushi Stop,Japanese,Delhi,4,322.21,0,322.21,64,3.9,Wallet
+460,2024-05-08,Shawarma Street,Middle Eastern,Surat,3,517.1,30,361.97,25,3.2,Wallet
+389,2024-05-10,Idli Wala,South Indian,Pune,1,380.71,20,304.57,20,3.3,UPI
+499,2024-05-10,Punjabi Dhaba,North Indian,Delhi,5,461.41,0,461.41,29,4.5,Card
+435,2024-05-11,Pasta Palace,Italian,Surat,3,982.49,0,982.49,34,3.6,Wallet
+88,2024-05-12,Pizza Hub,Italian,Delhi,3,230.77,0,230.77,31,4.0,Card
+215,2024-05-13,Pizza Hub,Italian,Surat,1,733.64,0,733.64,24,3.5,Cash
+423,2024-05-16,Biryani Blues,North Indian,Pune,1,735.29,30,514.7,40,3.2,UPI
+63,2024-05-18,The Waffle Co,Desserts,Bangalore,5,779.85,10,701.87,28,3.3,UPI
+357,2024-05-18,Burger Barn,Fast Food,Surat,1,880.54,50,440.27,36,4.3,UPI
+299,2024-05-19,The Waffle Co,Desserts,Hyderabad,3,1019.25,0,1019.25,36,3.2,Wallet
+72,2024-05-20,Thali Express,Gujarati,Mumbai,1,918.39,10,826.55,68,2.2,Wallet
+495,2024-05-20,Noodle House,Chinese,Chennai,4,1173.25,30,821.27,43,5.0,Wallet
+347,2024-05-22,Idli Wala,South Indian,Bangalore,1,913.33,0,913.33,53,3.2,Wallet
+445,2024-05-23,Dragon Palace,Chinese,Hyderabad,1,1108.73,0,1108.73,75,4.5,Cash
+20,2024-05-24,Sushi Stop,Japanese,Chennai,5,1046.23,10,941.61,54,4.0,Cash
+488,2024-05-25,Shawarma Street,Middle Eastern,Chennai,5,876.4,10,788.76,27,3.0,Wallet
+66,2024-05-26,Sushi Stop,Japanese,Surat,2,156.3,30,109.41,74,2.8,Wallet
+227,2024-05-26,Dosa Corner,South Indian,Surat,3,159.11,10,143.2,23,4.1,Card
+432,2024-05-26,Dosa Corner,South Indian,Pune,1,601.35,10,541.22,45,3.8,Cash
+438,2024-05-26,Sushi Stop,Japanese,Bangalore,3,518.11,0,518.11,61,2.2,Card
+98,2024-05-27,Tandoor Nights,North Indian,Pune,1,942.61,0,942.61,61,4.4,UPI
+288,2024-05-29,Dragon Palace,Chinese,Surat,5,620.68,0,620.68,73,3.0,Cash
+348,2024-05-29,Thali Express,Gujarati,Bangalore,5,587.24,0,587.24,29,4.0,UPI
+173,2024-05-31,Chole Bhature King,North Indian,Bangalore,5,962.46,30,673.72,74,4.4,Cash
+465,2024-05-31,Dosa Corner,South Indian,Pune,4,331.14,30,231.8,45,3.7,Wallet
+486,2024-05-31,Biryani Blues,North Indian,Delhi,2,356.89,30,249.82,56,2.5,Card
+80,2024-06-01,Sushi Stop,Japanese,Bangalore,5,127.96,10,115.16,56,4.9,Card
+27,2024-06-02,Punjabi Dhaba,North Indian,Pune,5,723.9,50,361.95,27,4.3,Wallet
+343,2024-06-02,Biryani Blues,North Indian,Pune,5,990.0,50,495.0,70,2.8,Cash
+437,2024-06-02,Dosa Corner,South Indian,Delhi,5,958.78,10,862.9,53,3.4,UPI
+247,2024-06-03,Thali Express,Gujarati,Chennai,3,936.79,0,936.79,18,4.4,Wallet
+92,2024-06-04,Sushi Stop,Japanese,Chennai,4,183.57,10,165.21,37,2.1,Cash
+161,2024-06-07,Dragon Palace,Chinese,Hyderabad,4,1019.52,0,1019.52,73,4.6,Cash
+251,2024-06-07,The Waffle Co,Desserts,Bangalore,5,1090.65,0,1090.65,40,2.4,Wallet
+375,2024-06-09,Dosa Corner,South Indian,Mumbai,3,115.32,20,92.26,62,3.2,Wallet
+318,2024-06-10,Noodle House,Chinese,Chennai,2,1100.8,0,1100.8,58,4.7,UPI
+333,2024-06-10,Tandoor Nights,North Indian,Chennai,3,397.31,30,278.12,69,3.2,Cash
+281,2024-06-11,Burger Barn,Fast Food,Delhi,1,556.01,0,556.01,29,2.2,Cash
+113,2024-06-12,Burger Barn,Fast Food,Chennai,2,777.73,0,777.73,24,3.4,Cash
+126,2024-06-12,The Waffle Co,Desserts,Chennai,3,516.93,30,361.85,53,4.5,Card
+280,2024-06-12,Chole Bhature King,North Indian,Pune,5,289.37,50,144.69,22,2.2,Wallet
+470,2024-06-12,Thali Express,Gujarati,Mumbai,3,133.85,50,66.92,55,5.0,Card
+471,2024-06-12,Punjabi Dhaba,North Indian,Hyderabad,3,698.05,10,628.25,34,2.2,UPI
+338,2024-06-13,Dosa Corner,South Indian,Mumbai,1,977.3,30,684.11,47,4.1,Card
+107,2024-06-16,Idli Wala,South Indian,Delhi,5,134.04,20,107.23,40,3.7,Cash
+293,2024-06-16,Chole Bhature King,North Indian,Delhi,4,810.68,50,405.34,24,3.7,Card
+387,2024-06-16,Idli Wala,South Indian,Delhi,1,321.2,20,256.96,40,2.6,Card
+393,2024-06-16,Punjabi Dhaba,North Indian,Hyderabad,1,486.79,30,340.75,67,3.4,Wallet
+341,2024-06-17,The Waffle Co,Desserts,Pune,1,899.61,10,809.65,74,2.6,UPI
+434,2024-06-19,Burger Barn,Fast Food,Bangalore,2,1063.07,30,744.15,54,4.3,Wallet
+32,2024-06-20,Shawarma Street,Middle Eastern,Chennai,1,717.97,0,717.97,49,2.8,Card
+67,2024-06-22,Idli Wala,South Indian,Mumbai,1,133.26,50,66.63,20,3.9,Wallet
+123,2024-06-23,Dosa Corner,South Indian,Chennai,4,454.39,10,408.95,34,4.4,Wallet
+262,2024-06-24,Noodle House,Chinese,Hyderabad,1,617.48,0,617.48,34,2.3,Wallet
+57,2024-06-25,Sushi Stop,Japanese,Delhi,3,674.56,0,674.56,27,3.4,Card
+191,2024-06-25,Pasta Palace,Italian,Hyderabad,5,323.01,50,161.5,52,3.9,Wallet
+408,2024-06-25,Idli Wala,South Indian,Bangalore,4,879.86,10,791.87,55,2.9,Card
+119,2024-06-26,Thali Express,Gujarati,Mumbai,1,939.04,20,751.23,17,2.6,Cash
+121,2024-06-26,The Waffle Co,Desserts,Bangalore,2,407.34,0,407.34,56,3.4,UPI
+257,2024-06-26,Chole Bhature King,North Indian,Delhi,1,359.54,0,359.54,45,2.0,Card
+394,2024-06-26,Burger Barn,Fast Food,Surat,5,958.92,30,671.24,22,2.5,Card
+151,2024-06-27,Idli Wala,South Indian,Surat,4,1151.5,0,1151.5,36,3.1,Cash
+200,2024-06-27,Chole Bhature King,North Indian,Pune,4,220.24,0,220.24,40,2.6,Wallet
+167,2024-06-28,Pizza Hub,Italian,Pune,5,131.6,20,105.28,46,3.6,UPI
+433,2024-06-28,Biryani Blues,North Indian,Delhi,5,1045.87,0,1045.87,45,4.2,Cash
+213,2024-06-30,Dosa Corner,South Indian,Delhi,4,601.87,10,541.68,19,3.2,Wallet
+374,2024-06-30,Idli Wala,South Indian,Mumbai,1,145.4,20,116.32,61,3.5,UPI
+410,2024-07-01,Idli Wala,South Indian,Hyderabad,2,554.87,0,554.87,34,2.5,Cash
+188,2024-07-03,Shawarma Street,Middle Eastern,Mumbai,3,1168.09,10,1051.28,31,4.7,UPI
+85,2024-07-04,Dosa Corner,South Indian,Pune,3,856.2,30,599.34,64,4.1,Card
+345,2024-07-04,Dragon Palace,Chinese,Hyderabad,5,434.61,10,391.15,33,2.1,Wallet
+274,2024-07-06,The Waffle Co,Desserts,Hyderabad,4,1150.81,30,805.57,74,2.8,Card
+398,2024-07-08,Idli Wala,South Indian,Mumbai,5,875.11,30,612.58,61,2.5,Wallet
+480,2024-07-08,Biryani Blues,North Indian,Delhi,1,409.85,10,368.87,31,3.4,UPI
+139,2024-07-09,Noodle House,Chinese,Bangalore,2,578.51,0,578.51,53,2.1,Wallet
+3,2024-07-10,Tandoor Nights,North Indian,Hyderabad,2,250.55,20,200.44,57,2.5,Card
+45,2024-07-11,Tandoor Nights,North Indian,Bangalore,5,333.83,0,333.83,24,4.1,Card
+21,2024-07-13,Punjabi Dhaba,North Indian,Delhi,3,84.83,50,42.41,37,4.1,Cash
+475,2024-07-13,Dragon Palace,Chinese,Delhi,4,508.95,20,407.16,23,2.7,Card
+9,2024-07-14,Punjabi Dhaba,North Indian,Delhi,5,533.97,0,533.97,72,4.4,Cash
+2,2024-07-15,Pasta Palace,Italian,Chennai,5,180.62,10,162.56,54,3.5,Cash
+214,2024-07-15,Punjabi Dhaba,North Indian,Hyderabad,5,929.68,20,743.74,72,3.3,Wallet
+110,2024-07-16,Dosa Corner,South Indian,Delhi,4,1154.45,0,1154.45,29,3.0,UPI
+89,2024-07-18,Punjabi Dhaba,North Indian,Pune,2,744.84,0,744.84,53,4.0,Card
+128,2024-07-18,Tandoor Nights,North Indian,Bangalore,2,1041.2,20,832.96,18,4.5,Card
+373,2024-07-19,Pasta Palace,Italian,Surat,2,950.68,20,760.54,19,4.4,Card
+454,2024-07-19,Pasta Palace,Italian,Bangalore,2,522.37,0,522.37,32,3.3,UPI
+105,2024-07-20,Punjabi Dhaba,North Indian,Hyderabad,2,1070.33,0,1070.33,38,4.3,Cash
+220,2024-07-20,Dosa Corner,South Indian,Mumbai,4,722.89,0,722.89,35,2.7,Card
+239,2024-07-22,Dragon Palace,Chinese,Chennai,1,594.14,0,594.14,27,3.6,UPI
+15,2024-07-23,Sushi Stop,Japanese,Hyderabad,3,678.49,0,678.49,26,4.6,Wallet
+28,2024-07-23,Noodle House,Chinese,Delhi,3,596.12,10,536.51,23,4.6,Wallet
+46,2024-07-23,Sushi Stop,Japanese,Pune,2,275.05,0,275.05,41,5.0,Cash
+346,2024-07-23,Sushi Stop,Japanese,Chennai,3,807.13,50,403.56,70,4.8,Wallet
+404,2024-07-23,Chole Bhature King,North Indian,Bangalore,1,750.94,30,525.66,16,2.6,Wallet
+316,2024-07-24,Shawarma Street,Middle Eastern,Mumbai,5,847.51,0,847.51,26,2.8,UPI
+1,2024-07-25,Sushi Stop,Japanese,Delhi,5,280.26,0,280.26,30,2.4,Card
+476,2024-07-26,Burger Barn,Fast Food,Delhi,1,194.6,0,194.6,58,2.3,UPI
+90,2024-07-27,The Waffle Co,Desserts,Delhi,2,827.03,30,578.92,68,2.4,UPI
+23,2024-07-28,Tandoor Nights,North Indian,Surat,3,815.34,20,652.27,15,2.3,Cash
+33,2024-07-30,Burger Barn,Fast Food,Delhi,2,738.72,0,738.72,18,3.2,Card
+25,2024-08-01,Chole Bhature King,North Indian,Pune,5,781.09,50,390.55,64,3.9,Card
+135,2024-08-01,Tandoor Nights,North Indian,Delhi,4,1134.67,20,907.74,71,4.3,UPI
+271,2024-08-01,Chole Bhature King,North Indian,Pune,3,838.01,0,838.01,31,3.8,Card
+29,2024-08-02,Pasta Palace,Italian,Chennai,2,483.02,20,386.42,28,2.8,Wallet
+71,2024-08-02,Sushi Stop,Japanese,Chennai,1,167.01,0,167.01,75,3.6,Cash
+492,2024-08-02,The Waffle Co,Desserts,Pune,5,235.52,0,235.52,74,3.3,Card
+18,2024-08-03,The Waffle Co,Desserts,Bangalore,1,643.53,0,643.53,73,4.1,Wallet
+416,2024-08-03,Thali Express,Gujarati,Mumbai,1,512.77,20,410.22,31,4.2,Wallet
+5,2024-08-05,Dragon Palace,Chinese,Bangalore,5,170.51,20,136.41,48,4.7,Wallet
+286,2024-08-05,Dragon Palace,Chinese,Mumbai,2,596.55,0,596.55,48,3.7,Cash
+462,2024-08-07,The Waffle Co,Desserts,Delhi,2,393.2,0,393.2,25,3.2,Cash
+350,2024-08-09,Sushi Stop,Japanese,Hyderabad,3,498.19,10,448.37,47,4.7,Cash
+415,2024-08-12,The Waffle Co,Desserts,Chennai,2,789.29,10,710.36,74,3.3,UPI
+243,2024-08-13,Sushi Stop,Japanese,Hyderabad,1,388.27,0,388.27,49,2.2,UPI
+380,2024-08-13,Punjabi Dhaba,North Indian,Hyderabad,2,428.44,0,428.44,51,3.2,Card
+10,2024-08-14,Burger Barn,Fast Food,Pune,4,1004.15,30,702.9,23,3.1,Wallet
+168,2024-08-14,Shawarma Street,Middle Eastern,Hyderabad,5,143.98,10,129.58,28,4.8,Wallet
+300,2024-08-14,Burger Barn,Fast Food,Surat,1,147.84,30,103.49,72,3.7,Wallet
+16,2024-08-15,Dragon Palace,Chinese,Bangalore,2,811.77,30,568.24,34,2.3,Card
+42,2024-08-15,Punjabi Dhaba,North Indian,Bangalore,3,740.01,0,740.01,52,3.2,Cash
+216,2024-08-15,Pasta Palace,Italian,Hyderabad,1,96.02,0,96.02,74,2.9,UPI
+248,2024-08-16,Tandoor Nights,North Indian,Chennai,5,991.76,30,694.23,52,4.9,Card
+386,2024-08-16,Thali Express,Gujarati,Surat,4,113.39,0,113.39,23,3.6,UPI
+406,2024-08-16,The Waffle Co,Desserts,Mumbai,3,195.75,0,195.75,21,4.4,Card
+74,2024-08-17,Burger Barn,Fast Food,Pune,3,790.66,0,790.66,44,2.8,Card
+439,2024-08-17,Pasta Palace,Italian,Mumbai,1,764.2,0,764.2,66,2.3,Wallet
+260,2024-08-18,Tandoor Nights,North Indian,Pune,1,298.62,50,149.31,47,4.3,Cash
+276,2024-08-18,Tandoor Nights,North Indian,Mumbai,2,704.08,0,704.08,33,2.3,Wallet
+306,2024-08-18,Shawarma Street,Middle Eastern,Surat,1,1095.28,0,1095.28,34,2.6,Cash
+94,2024-08-20,Noodle House,Chinese,Surat,1,1114.12,30,779.88,50,4.9,Card
+201,2024-08-21,Noodle House,Chinese,Surat,3,470.47,20,376.38,69,4.8,Cash
+385,2024-08-21,Tandoor Nights,North Indian,Bangalore,3,626.0,50,313.0,40,4.8,UPI
+108,2024-08-27,Dragon Palace,Chinese,Pune,1,968.58,50,484.29,40,5.0,Wallet
+381,2024-08-28,Tandoor Nights,North Indian,Surat,2,675.99,20,540.79,55,3.2,Wallet
+165,2024-08-30,Dragon Palace,Chinese,Surat,5,968.79,20,775.03,36,3.8,Card
+443,2024-08-30,Tandoor Nights,North Indian,Mumbai,1,1069.1,0,1069.1,60,2.6,Cash
+87,2024-08-31,Sushi Stop,Japanese,Hyderabad,5,690.17,50,345.08,38,3.8,Wallet
+223,2024-08-31,Idli Wala,South Indian,Chennai,5,283.18,10,254.86,21,2.3,Card
+319,2024-08-31,The Waffle Co,Desserts,Chennai,1,845.14,0,845.14,63,2.9,Card
+93,2024-09-01,Shawarma Street,Middle Eastern,Mumbai,4,1065.28,0,1065.28,30,4.3,Cash
+169,2024-09-02,Biryani Blues,North Indian,Delhi,2,164.76,0,164.76,49,3.9,Cash
+114,2024-09-04,Chole Bhature King,North Indian,Hyderabad,2,589.19,20,471.35,48,3.5,Card
+464,2024-09-04,Shawarma Street,Middle Eastern,Hyderabad,4,1174.03,50,587.01,22,4.5,Cash
+190,2024-09-05,Tandoor Nights,North Indian,Chennai,1,753.33,0,753.33,25,3.8,Cash
+164,2024-09-06,Dosa Corner,South Indian,Delhi,5,1120.07,20,896.06,19,3.2,Card
+202,2024-09-06,Thali Express,Gujarati,Chennai,5,235.81,20,188.65,28,3.7,Wallet
+428,2024-09-06,Thali Express,Gujarati,Hyderabad,3,429.65,20,343.72,33,2.7,Card
+474,2024-09-07,Punjabi Dhaba,North Indian,Hyderabad,3,1194.1,0,1194.1,75,3.0,Cash
+284,2024-09-10,Pizza Hub,Italian,Delhi,4,663.28,50,331.64,31,3.6,Card
+481,2024-09-10,Thali Express,Gujarati,Hyderabad,5,270.34,30,189.24,58,3.9,Wallet
+61,2024-09-11,Sushi Stop,Japanese,Pune,4,939.8,0,939.8,72,3.9,Card
+13,2024-09-12,Noodle House,Chinese,Delhi,3,211.28,30,147.9,67,3.1,UPI
+308,2024-09-12,Thali Express,Gujarati,Surat,1,825.15,50,412.57,56,4.2,UPI
+14,2024-09-13,Burger Barn,Fast Food,Mumbai,5,1012.46,10,911.21,36,2.6,Card
+175,2024-09-13,Tandoor Nights,North Indian,Bangalore,4,120.49,10,108.44,66,4.2,Cash
+51,2024-09-14,Dosa Corner,South Indian,Delhi,5,622.8,10,560.52,60,4.6,Cash
+457,2024-09-14,Shawarma Street,Middle Eastern,Hyderabad,2,477.66,50,238.83,48,4.1,Wallet
+112,2024-09-15,Biryani Blues,North Indian,Delhi,5,1191.59,30,834.11,42,3.8,Wallet
+326,2024-09-15,Punjabi Dhaba,North Indian,Chennai,2,1094.87,0,1094.87,71,2.2,Wallet
+331,2024-09-16,Thali Express,Gujarati,Bangalore,1,674.9,50,337.45,47,2.9,Wallet
+34,2024-09-18,Dragon Palace,Chinese,Pune,3,257.54,50,128.77,43,2.2,Wallet
+75,2024-09-18,Dosa Corner,South Indian,Surat,5,337.55,0,337.55,37,3.8,Cash
+287,2024-09-18,Idli Wala,South Indian,Delhi,3,413.76,30,289.63,45,4.9,Cash
+367,2024-09-18,Chole Bhature King,North Indian,Mumbai,3,883.05,0,883.05,33,2.4,UPI
+147,2024-09-19,Idli Wala,South Indian,Surat,1,1064.29,30,745.0,19,4.6,UPI
+156,2024-09-19,Tandoor Nights,North Indian,Pune,5,283.49,50,141.75,38,2.6,UPI
+157,2024-09-19,Pizza Hub,Italian,Hyderabad,1,758.77,20,607.02,42,2.9,Wallet
+183,2024-09-19,Biryani Blues,North Indian,Bangalore,5,567.2,10,510.48,69,4.7,Card
+483,2024-09-21,Idli Wala,South Indian,Surat,4,946.8,0,946.8,40,4.0,Card
+231,2024-09-22,Idli Wala,South Indian,Chennai,1,352.96,0,352.96,40,4.5,Card
+187,2024-09-24,Pizza Hub,Italian,Bangalore,5,190.07,0,190.07,70,3.4,Cash
+377,2024-09-26,Punjabi Dhaba,North Indian,Bangalore,4,1072.42,0,1072.42,56,4.5,UPI
+420,2024-09-27,Noodle House,Chinese,Delhi,2,969.44,30,678.61,55,4.1,Card
+226,2024-09-28,Idli Wala,South Indian,Bangalore,5,742.61,0,742.61,74,2.1,Card
+109,2024-09-29,Punjabi Dhaba,North Indian,Bangalore,2,868.52,30,607.96,20,2.7,Cash
+395,2024-09-29,Sushi Stop,Japanese,Bangalore,3,639.47,50,319.74,19,2.3,Cash
+466,2024-09-29,Shawarma Street,Middle Eastern,Bangalore,3,444.47,0,444.47,41,3.8,Wallet
+19,2024-09-30,Dosa Corner,South Indian,Bangalore,4,1067.37,50,533.68,41,4.9,Cash
+368,2024-09-30,Tandoor Nights,North Indian,Mumbai,4,1001.83,30,701.28,64,2.1,UPI
+95,2024-10-01,Biryani Blues,North Indian,Mumbai,1,1007.6,0,1007.6,61,4.2,Wallet
+115,2024-10-01,Chole Bhature King,North Indian,Pune,4,952.48,30,666.74,45,2.1,Wallet
+230,2024-10-01,Sushi Stop,Japanese,Hyderabad,4,291.57,20,233.26,23,2.9,Wallet
+127,2024-10-02,Pizza Hub,Italian,Mumbai,4,160.71,0,160.71,20,4.0,Card
+253,2024-10-02,Punjabi Dhaba,North Indian,Bangalore,4,288.4,30,201.88,17,2.4,Card
+329,2024-10-02,Dragon Palace,Chinese,Mumbai,1,767.19,20,613.75,27,2.8,UPI
+335,2024-10-03,Thali Express,Gujarati,Hyderabad,1,1089.72,10,980.75,18,3.6,Cash
+447,2024-10-03,Biryani Blues,North Indian,Surat,5,1197.75,10,1077.98,52,2.8,UPI
+489,2024-10-06,Sushi Stop,Japanese,Mumbai,3,161.37,0,161.37,39,5.0,Card
+91,2024-10-07,Pasta Palace,Italian,Pune,3,239.51,0,239.51,41,3.6,Card
+106,2024-10-07,Chole Bhature King,North Indian,Hyderabad,3,904.14,30,632.9,45,3.9,Cash
+76,2024-10-11,Sushi Stop,Japanese,Surat,2,721.66,30,505.16,36,4.2,Wallet
+312,2024-10-11,Noodle House,Chinese,Chennai,1,893.76,0,893.76,60,4.6,Wallet
+83,2024-10-12,Dosa Corner,South Indian,Chennai,5,1026.34,0,1026.34,49,2.9,Card
+266,2024-10-12,Dragon Palace,Chinese,Surat,2,466.73,30,326.71,42,4.6,Cash
+36,2024-10-13,The Waffle Co,Desserts,Delhi,5,274.48,50,137.24,37,4.0,UPI
+133,2024-10-13,Dosa Corner,South Indian,Mumbai,5,848.13,0,848.13,35,3.5,Cash
+291,2024-10-13,Dragon Palace,Chinese,Hyderabad,1,966.88,20,773.5,25,2.3,Cash
+321,2024-10-13,Tandoor Nights,North Indian,Delhi,3,216.96,30,151.87,18,2.7,Wallet
+129,2024-10-14,Sushi Stop,Japanese,Delhi,1,1054.49,0,1054.49,35,2.6,Wallet
+303,2024-10-15,Idli Wala,South Indian,Bangalore,3,467.92,0,467.92,22,4.3,UPI
+278,2024-10-16,Dosa Corner,South Indian,Bangalore,1,743.95,0,743.95,63,2.4,Card
+315,2024-10-16,Idli Wala,South Indian,Pune,1,571.74,0,571.74,15,2.2,UPI
+359,2024-10-16,Dosa Corner,South Indian,Pune,4,765.49,20,612.39,62,2.3,Wallet
+41,2024-10-17,Chole Bhature King,North Indian,Chennai,5,1059.1,0,1059.1,20,4.6,Cash
+181,2024-10-17,Tandoor Nights,North Indian,Surat,3,187.82,30,131.47,46,4.7,UPI
+294,2024-10-17,Sushi Stop,Japanese,Surat,1,1075.19,50,537.6,46,3.9,UPI
+354,2024-10-17,Thali Express,Gujarati,Pune,2,1013.27,50,506.63,59,3.3,Wallet
+177,2024-10-18,Idli Wala,South Indian,Pune,4,117.98,10,106.18,53,4.6,Cash
+320,2024-10-19,Dragon Palace,Chinese,Mumbai,3,667.83,30,467.48,54,4.6,Card
+392,2024-10-19,Biryani Blues,North Indian,Bangalore,2,373.05,30,261.13,52,2.2,UPI
+212,2024-10-20,Sushi Stop,Japanese,Chennai,1,455.92,20,364.74,15,3.5,UPI
+301,2024-10-20,Tandoor Nights,North Indian,Mumbai,4,781.08,0,781.08,68,3.6,Cash
+327,2024-10-20,Dragon Palace,Chinese,Mumbai,3,573.96,0,573.96,39,3.4,Wallet
+101,2024-10-21,Tandoor Nights,North Indian,Bangalore,5,1022.35,30,715.64,57,3.2,Card
+195,2024-10-22,Tandoor Nights,North Indian,Delhi,2,334.76,0,334.76,42,4.9,UPI
+323,2024-10-22,The Waffle Co,Desserts,Mumbai,3,779.48,30,545.64,24,2.1,Wallet
+217,2024-10-23,Biryani Blues,North Indian,Mumbai,4,502.08,30,351.46,34,3.8,Wallet
+324,2024-10-23,Dosa Corner,South Indian,Surat,4,304.34,20,243.47,30,2.9,Card
+77,2024-10-24,Noodle House,Chinese,Mumbai,1,552.74,0,552.74,42,3.4,UPI
+208,2024-10-24,Tandoor Nights,North Indian,Hyderabad,1,189.29,0,189.29,44,2.5,Cash
+401,2024-10-24,Pasta Palace,Italian,Surat,2,465.48,30,325.84,24,4.9,Cash
+158,2024-10-26,The Waffle Co,Desserts,Pune,4,1193.88,20,955.1,54,2.3,Card
+171,2024-10-26,Noodle House,Chinese,Pune,4,115.75,10,104.17,27,3.2,Cash
+196,2024-10-26,Biryani Blues,North Indian,Chennai,1,443.32,30,310.32,42,3.3,Card
+484,2024-10-29,Biryani Blues,North Indian,Bangalore,3,326.41,30,228.49,46,2.7,Cash
+7,2024-10-31,The Waffle Co,Desserts,Delhi,5,819.54,0,819.54,17,2.3,Wallet
+372,2024-10-31,Punjabi Dhaba,North Indian,Pune,2,730.23,0,730.23,39,3.2,Card
+141,2024-11-02,Biryani Blues,North Indian,Chennai,2,832.27,0,832.27,17,3.5,Cash
+150,2024-11-03,Dragon Palace,Chinese,Surat,5,916.3,0,916.3,38,2.4,Wallet
+246,2024-11-03,The Waffle Co,Desserts,Chennai,4,264.24,50,132.12,56,4.4,Cash
+277,2024-11-03,The Waffle Co,Desserts,Hyderabad,5,873.97,10,786.57,48,3.7,UPI
+64,2024-11-04,Thali Express,Gujarati,Bangalore,1,949.92,0,949.92,22,4.2,Wallet
+479,2024-11-04,Chole Bhature King,North Indian,Pune,3,925.81,0,925.81,73,2.3,Wallet
+378,2024-11-05,Biryani Blues,North Indian,Mumbai,4,585.21,20,468.17,34,4.1,Card
+97,2024-11-06,Dragon Palace,Chinese,Delhi,4,286.59,50,143.29,23,4.9,Wallet
+103,2024-11-06,Burger Barn,Fast Food,Hyderabad,1,703.58,30,492.51,64,4.9,Card
+272,2024-11-08,Thali Express,Gujarati,Hyderabad,1,628.92,10,566.03,40,4.5,UPI
+142,2024-11-09,Chole Bhature King,North Indian,Mumbai,3,1043.16,0,1043.16,41,4.2,UPI
+134,2024-11-11,Tandoor Nights,North Indian,Surat,2,320.43,10,288.39,42,4.4,Card
+403,2024-11-12,Chole Bhature King,North Indian,Pune,3,1049.97,20,839.98,69,3.0,Cash
+412,2024-11-12,Dosa Corner,South Indian,Bangalore,1,1170.71,0,1170.71,72,3.2,Wallet
+417,2024-11-12,Sushi Stop,Japanese,Delhi,4,95.66,0,95.66,74,3.1,Cash
+265,2024-11-13,Chole Bhature King,North Indian,Pune,1,805.38,50,402.69,56,2.4,Card
+296,2024-11-13,Sushi Stop,Japanese,Mumbai,4,854.88,20,683.9,63,4.2,Cash
+407,2024-11-13,Idli Wala,South Indian,Bangalore,5,607.97,0,607.97,64,2.8,Card
+99,2024-11-16,Biryani Blues,North Indian,Chennai,2,717.93,50,358.96,69,3.1,Wallet
+252,2024-11-19,Chole Bhature King,North Indian,Mumbai,3,567.45,10,510.71,72,4.7,Cash
+211,2024-11-21,Burger Barn,Fast Food,Hyderabad,2,443.12,20,354.5,39,2.8,UPI
+330,2024-11-21,Pizza Hub,Italian,Delhi,4,644.56,30,451.19,72,2.0,UPI
+180,2024-11-23,Dosa Corner,South Indian,Mumbai,3,392.71,10,353.44,45,4.4,Wallet
+258,2024-11-24,Noodle House,Chinese,Pune,1,139.03,50,69.52,71,2.9,Cash
+40,2024-11-25,Pasta Palace,Italian,Chennai,1,338.83,0,338.83,73,4.0,Cash
+461,2024-11-25,Noodle House,Chinese,Hyderabad,2,773.07,0,773.07,45,4.1,UPI
+270,2024-11-26,Dragon Palace,Chinese,Hyderabad,4,403.14,10,362.83,66,3.0,Card
+490,2024-11-26,Thali Express,Gujarati,Delhi,1,1013.1,0,1013.1,51,4.2,Card
+47,2024-11-27,Burger Barn,Fast Food,Delhi,5,185.23,0,185.23,15,3.7,Cash
+170,2024-11-28,Dragon Palace,Chinese,Bangalore,4,808.21,0,808.21,73,4.2,UPI
+449,2024-11-28,Pizza Hub,Italian,Delhi,4,852.59,50,426.3,57,5.0,Card
+298,2024-11-29,Pizza Hub,Italian,Mumbai,1,197.97,20,158.38,43,3.8,Card
+234,2024-11-30,Dosa Corner,South Indian,Mumbai,5,436.3,30,305.41,35,4.7,Cash
+383,2024-12-01,Burger Barn,Fast Food,Chennai,4,338.27,30,236.79,60,3.6,UPI
+409,2024-12-01,Tandoor Nights,North Indian,Bangalore,3,172.22,0,172.22,44,2.7,Wallet
+209,2024-12-02,Shawarma Street,Middle Eastern,Mumbai,2,700.86,0,700.86,70,4.8,Card
+221,2024-12-04,Pasta Palace,Italian,Chennai,3,1056.89,30,739.82,22,3.5,UPI
+268,2024-12-04,Pasta Palace,Italian,Bangalore,3,813.58,0,813.58,53,4.0,Cash
+322,2024-12-04,Biryani Blues,North Indian,Mumbai,1,1131.07,0,1131.07,64,3.8,Wallet
+199,2024-12-05,Sushi Stop,Japanese,Delhi,2,685.32,30,479.72,20,4.5,Cash
+203,2024-12-05,Burger Barn,Fast Food,Hyderabad,5,409.71,0,409.71,69,2.9,Card
+472,2024-12-05,Tandoor Nights,North Indian,Pune,3,853.93,0,853.93,35,3.1,Wallet
+22,2024-12-06,Shawarma Street,Middle Eastern,Delhi,3,816.03,30,571.22,62,4.3,Cash
+353,2024-12-06,Burger Barn,Fast Food,Hyderabad,5,138.34,30,96.84,15,4.7,Card
+427,2024-12-07,Burger Barn,Fast Food,Chennai,3,147.02,20,117.62,36,4.4,Cash
+152,2024-12-08,Burger Barn,Fast Food,Bangalore,2,764.51,50,382.25,52,2.3,Wallet
+244,2024-12-08,Idli Wala,South Indian,Delhi,3,866.06,30,606.24,54,4.9,Card
+56,2024-12-09,Burger Barn,Fast Food,Mumbai,5,673.95,0,673.95,27,4.2,Cash
+219,2024-12-09,Biryani Blues,North Indian,Surat,4,80.89,0,80.89,31,2.1,UPI
+182,2024-12-11,Punjabi Dhaba,North Indian,Delhi,2,436.79,0,436.79,15,4.4,Wallet
+430,2024-12-11,Chole Bhature King,North Indian,Chennai,5,1162.63,30,813.84,24,3.6,Wallet
+145,2024-12-12,Idli Wala,South Indian,Hyderabad,5,588.21,0,588.21,32,4.2,Wallet
+37,2024-12-13,Pizza Hub,Italian,Chennai,2,1004.08,0,1004.08,24,3.6,Wallet
+295,2024-12-14,Dosa Corner,South Indian,Delhi,4,409.78,0,409.78,48,3.6,Cash
+356,2024-12-15,Pizza Hub,Italian,Chennai,4,1050.5,50,525.25,75,2.5,Wallet
+8,2024-12-16,Tandoor Nights,North Indian,Hyderabad,1,1129.08,0,1129.08,55,2.3,UPI
+307,2024-12-17,Dosa Corner,South Indian,Surat,1,539.47,0,539.47,55,3.6,Wallet
+379,2024-12-17,Biryani Blues,North Indian,Mumbai,2,868.78,20,695.02,29,2.1,Card
+362,2024-12-20,The Waffle Co,Desserts,Pune,5,404.18,0,404.18,26,2.4,UPI
+309,2024-12-22,Pizza Hub,Italian,Chennai,5,511.56,0,511.56,67,4.9,Card
+153,2024-12-23,Idli Wala,South Indian,Delhi,4,391.61,50,195.81,31,3.4,Cash
+450,2024-12-23,Pizza Hub,Italian,Mumbai,5,233.32,10,209.99,30,4.6,Wallet
+305,2024-12-25,Thali Express,Gujarati,Surat,5,1041.84,30,729.29,37,5.0,Cash
+396,2024-12-25,Dosa Corner,South Indian,Hyderabad,2,846.57,50,423.29,49,4.2,UPI
+65,2024-12-26,Chole Bhature King,North Indian,Hyderabad,3,650.81,20,520.65,30,3.8,UPI
+192,2024-12-26,Chole Bhature King,North Indian,Delhi,2,638.32,50,319.16,36,2.9,Wallet
+250,2024-12-27,Biryani Blues,North Indian,Surat,4,594.65,0,594.65,31,3.3,Cash
+285,2024-12-27,Tandoor Nights,North Indian,Pune,5,963.16,10,866.84,52,4.9,Card
+426,2024-12-28,Sushi Stop,Japanese,Surat,2,438.0,0,438.0,30,4.7,UPI
+259,2024-12-29,Tandoor Nights,North Indian,Delhi,3,851.33,0,851.33,65,4.2,Card
+125,2024-12-30,The Waffle Co,Desserts,Bangalore,1,275.9,0,275.9,37,3.1,Card
+311,2024-12-30,Dosa Corner,South Indian,Surat,4,259.64,30,181.75,54,4.3,Wallet
